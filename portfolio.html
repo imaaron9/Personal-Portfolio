@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Aarón Martínez</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+    <!-- Menú de navegación -->
+    <nav>
+        <ul>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#formacion">Formación</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <h1>Aarón Martínez</h1>
+        <p>Desarrollador Multiplataforma | Apasionado por la tecnología</p>
+    </header>
+
+    <div class="container">
+        <!-- SECCIÓN SOBRE MÍ -->
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+            <div class="sobre-mi-content">
+                <div class="sobre-mi-text">
+                    <p>Hola, soy Aarón Martínez. Me apasiona la tecnología y el desarrollo web. Actualmente estudio
+                        <strong>Desarrollo de Aplicaciones Multiplataforma</strong>.
+                    </p>
+                    <p>Me considero una persona proactiva, con ganas de aprender y enfrentarme a nuevos desafíos. Mi
+                        experiencia internacional me ha permitido desarrollar habilidades de adaptación y trabajo en
+                        equipo.</p>
+                </div>
+                <div class="sobre-mi-image">
+                    <div class="profile-image">
+                        <img src="./imagenes/IMG20241126154235.JPG" alt="Foto de Aarón Martínez" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN FORMACIÓN -->
+        <section id="formacion">
+            <h2>Formación</h2>
+            <div class="formacion-grid">
+                <div class="formacion-item">
+                    <h3>SMR</h3>
+                    <p>IES Leonardo Da Vinci</p>
+                    <small>2023 - 2025</small>
+                </div>
+                <div class="formacion-item">
+                    <h3>Prácticas en Empresa</h3>
+                    <p>Colaboración IT en Granvelada y HKS</p>
+                    <small>Bratislava, Eslovaquia</small>
+                </div>
+                <div class="formacion-item">
+                    <h3>Desarrollo de Aplicaciones Multiplataforma</h3>
+                    <p>IES Leonardo Da Vinci</p>
+                    <small>2025 - Actualidad</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN PROYECTOS -->
+        <section id="proyectos">
+            <h2>Mis proyectos / trabajos</h2>
+            <div class="proyectos-grid">
+                <!-- Proyecto Bratislava (carrusel) -->
+                <div class="proyecto-item">
+                    <div class="proyecto-img">
+                        <div class="carrusel-container">
+                            <div class="carrusel-slides">
+                                <img src="./imagenes/bratislava1.jpg" alt="Bratislava 1" class="carrusel-img active">
+                                <img src="./imagenes/bratislava2.jpg" alt="Bratislava 2" class="carrusel-img">
+                                <img src="./imagenes/bratislava3.jpg" alt="Bratislava 3" class="carrusel-img">
+                                <img src="./imagenes/bratislava4.jpg" alt="Bratislava 4" class="carrusel-img">
+                                <img src="./imagenes/bratislava5.jpg" alt="Bratislava 5" class="carrusel-img">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="proyecto-content">
+                        <h3>Proyecto en Empresa Internacional</h3>
+                        <p>Automatización de procesos de logística mediante el programa Odoo en la empresa HKS de
+                            Bratislava.</p>
+                        <div class="proyecto-tags">
+                            <span class="tag">Odoo</span>
+                            <span class="tag">Logística</span>
+                            <span class="tag">Bases de datos</span>
+                            <span class="tag">Páginas web</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto Smart Parking (GIF) -->
+                <div class="proyecto-item">
+                    <div class="proyecto-img">
+                        <img src="./imagenes/parking_grid_animation.gif" alt="Smart Parking animación"
+                            class="gif-ajustado">
+                    </div>
+                    <div class="proyecto-content">
+                        <h3>Smart Parking Albacete</h3>
+                        <p>Aplicación móvil para solución de parking en Albacete: marcar aparcamientos libres, ocupados
+                            y reservados en parking público y vía pública.</p>
+                        <div class="proyecto-tags">
+                            <span class="tag">App Móvil</span>
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Prototipo</span>
+                        </div>
+                    </div>
+                </div>
+            </div> <!-- Cierre de proyectos-grid -->
+        </section> <!-- Cierre de sección proyectos -->
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <div class="contacto-grid">
+                <div class="contacto-item">
+                    <div class="contacto-icon">📧</div>
+                    <h3>Email</h3>
+                    <a href="mailto:aaronmr2828@gmail.com">aaronmr2828@gmail.com</a>
+                </div>
+                <div class="contacto-item">
+                    <div class="contacto-icon">🐙</div>
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/imaaron9" target="_blank">@imaaron9</a>
+                </div>
+                <div class="contacto-item">
+                    <div class="contacto-icon">💼</div>
+                    <h3>LinkedIn</h3>
+                    <a href="#" target="_blank">Aarón Martínez</a>
+                </div>
+            </div>
+        </section>
+    </div> <!-- Cierre de container -->
+
+    <footer>
+        <p>&copy; 2026 - Aarón Martínez. Todos los derechos reservados.</p>
+        <p>Portfolio creado para GitHub Pages</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Menú activo y smooth scroll
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('nav ul li a');
+
+        function updateActiveLink() {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveLink);
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                navLinks.forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+                const targetId = this.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                window.scrollTo({
+                    top: targetSection.offsetTop - 70,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Carrusel automático Bratislava
+        document.addEventListener('DOMContentLoaded', function () {
+            const proyectoBratislava = document.querySelector('.proyecto-item:first-child .carrusel-slides');
+            if (proyectoBratislava) {
+                const imagenes = proyectoBratislava.querySelectorAll('.carrusel-img');
+                let index = 0;
+                function cambiarImagen() {
+                    imagenes.forEach(img => img.classList.remove('active'));
+                    index = (index + 1) % imagenes.length;
+                    imagenes[index].classList.add('active');
+                }
+                setInterval(cambiarImagen, 3000);
+            }
+        });
+    </script>
+</body>
+
+</html>
